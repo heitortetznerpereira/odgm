@@ -2,7 +2,10 @@ module github.com/heitortetznerpereira/odgm.git
 
 go 1.27.5
 
-require github.com/hajimehoshi/ebiten/v2 v2.10.7
+require (
+	github.com/hajimehoshi/ebiten/v2 v2.10.7
+	go.starlark.net v0.0.0-20261204002516-d911e04ae551
+)
 
 require (
 	github.com/ebitengine/gomobile v0.0.0-20260820040257-d11f821a26a6 // indirect

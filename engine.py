@@ -1,0 +1,2 @@
+class ODGM:
+    pass
